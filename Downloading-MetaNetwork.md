@@ -1,6 +1,6 @@
 There are two ways of downloading MetaNetwork: 
-## Cloning the GitHub repository. 
-### Requirements
+# Cloning the GitHub repository. 
+## Requirements
 This method is useful for people with some R experience. 
 1. Download the latest version of [R](https://www.r-project.org/) and [RStudio](https://rstudio.com/products/rstudio/download/#download)
 2. Download [MetaNetwork's GitHub repository](https://github.com/smith-chem-wisc/MetaNetwork) as a zip folder. 
