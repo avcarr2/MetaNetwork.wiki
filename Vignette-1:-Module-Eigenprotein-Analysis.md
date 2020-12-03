@@ -1,7 +1,7 @@
 # Data processing
 ## Load and run the sample files
 1. Start MetaNetwork and load ProstateCancerDataUpload.csv, ProstateCancerGroups.csv, and the human uniprot database from the vignette folder. Press the submit button and wait for the workload to finish. 
-2. Open the second tab and load the ResultsWGCNA.xlsx file. Select H. sapiens from the organism drop-down menu, and then click the submit button. 
+2. After the WGCNA workflow has finished, click on the "Step 2: GO Enrichment Analysis" tab and load the ResultsWGCNA.xlsx file. Select H. sapiens from the organism drop-down menu, and then click the submit button. 
 
 # Eigenprotein analysis
 When analyzing results from MetaNetwork, it helps to first look at the module eigenproteins to identify patterns of up- or downregulated modules across experimental groups or biological replicates. MetaNetwork produces three plots that are useful for this task. 
