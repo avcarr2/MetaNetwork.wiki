@@ -14,4 +14,4 @@ We can plot the mean module eigenproteins and compare the mean module eigenprote
 
 Plotting the mean module eigenproteins and applying significance tests (a detailed discussion of significance testing used can be found in the paper describing MetaNetwork) shows several modules with statistically significant differences in the mean module eigenproteins. Of these modules, the magenta module shows a significant decrease in the module eigenprotein between the tumor and non-adjacent tissue from the prostates diagnosed with aggressive cancer. 
 
-Module eigenprotein analysis can identify changes in pathway regulation. The next 
+Module eigenprotein analysis can identify changes in pathway regulation. Vignette 2 will demonstrate how to determine what biological pathway is represented by a module using gene ontology enrichment analysis. 
