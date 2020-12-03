@@ -38,4 +38,4 @@ _Enter custom power_. Setting this parameter allows users to specify what ß Met
 
 ### 5. GO Enrichment Workflow
 
-After the WGCNA workflow is complete, the Results folder will contain an Excel workbook named ResultsWGCNA.xlsx. The GO enrichment analysis only requires uploading this file, selecting the organism, and clicking submit job. After completion of the workflow, another Excel workbook, AllezEnrichment.xlsx, will be written to the Results folder. This completes the Meta
+After the WGCNA workflow is complete, the Results folder will contain an Excel workbook named ResultsWGCNA.xlsx. The GO enrichment analysis only requires uploading this file, selecting the organism, and clicking submit job. After completion of the workflow, another Excel workbook, AllezEnrichment.xlsx, will be written to the Results folder. This completes the GO Enrichment workflow. 
