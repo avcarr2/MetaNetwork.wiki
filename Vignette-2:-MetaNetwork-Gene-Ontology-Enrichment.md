@@ -1,8 +1,8 @@
 ## Uncovering the biological role of modules
 
-_Previous vignette summary_ We found that the expression of the magenta module eigenprotein expression is significantly decreased in the aggressive tumor samples when compared to non-adjacent, healthy tissue. 
+_Previous vignette summary_ We ran the WGCNA workflow in MetaNetwork and identified that the expression of the magenta module eigenprotein is significantly decreased in the aggressive tumor samples when compared to non-adjacent, healthy tissue. We also ran the GO Enrichment workflow. We will be using the AllezEnrichment.xlsx file for this vignette. 
 
-To identify the biological role of modules, gene ontology enrichment analysis can be applied. We will look at the top 10 GO terms and see if we can identify the biological role of the magenta module. 
+To identify the biological role of modules, gene ontology enrichment analysis can be applied. We will look at the top 10 GO terms and identify the biological role of the magenta module. 
 
 Open the AllezEnrichment.xlsx workbook and find the sheet labelled "magenta." The GO terms for the magenta module are found in this sheet. Highlight the contents of the whole sheet by holding ctrl + a and apply a filter to this sheet by going to Home > Sort&Filter > Filter. Sort by descending z.score. Examine the first 10 rows of GO terms in the second column. Immediately, we see terms for keratin filaments and biological structures that require keratin filaments, such as hemidesmosomes and intermediate filaments. 
 
